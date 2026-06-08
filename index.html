@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NASHLING FATHIMA T | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+overflow:hidden;
+color:white;
+}
+
+.page{
+display:none;
+height:100vh;
+padding:40px;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+animation:fade .8s;
+}
+
+.active{
+display:flex;
+}
+
+@keyframes fade{
+from{opacity:0;transform:translateY(30px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+#home{background:linear-gradient(135deg,#ff6b6b,#ffb347);}
+#about{background:linear-gradient(135deg,#6c5ce7,#a29bfe);}
+#skills{background:linear-gradient(135deg,#00b894,#55efc4);}
+#education{background:linear-gradient(135deg,#0984e3,#74b9ff);}
+#projects{background:linear-gradient(135deg,#e84393,#fd79a8);}
+#contact{background:linear-gradient(135deg,#fdcb6e,#e17055);}
+#career{background:linear-gradient(135deg,#2d3436,#636e72);}
+
+.card{
+background:rgba(255,255,255,.15);
+padding:30px;
+border-radius:25px;
+max-width:900px;
+backdrop-filter:blur(12px);
+box-shadow:0 0 25px rgba(0,0,0,.25);
+}
+
+.avatar{
+width:180px;
+height:180px;
+border-radius:50%;
+border:5px solid white;
+margin-bottom:20px;
+animation:float 3s infinite;
+}
+
+@keyframes float{
+50%{transform:translateY(-15px);}
+}
+
+h1{
+font-size:3rem;
+margin-bottom:10px;
+}
+
+h2{
+margin-bottom:15px;
+}
+
+p,li{
+line-height:1.8;
+}
+
+ul{
+text-align:left;
+margin-top:10px;
+}
+
+.btn{
+padding:12px 28px;
+border:none;
+border-radius:30px;
+background:white;
+color:black;
+font-weight:bold;
+cursor:pointer;
+margin:10px;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+input,textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:none;
+border-radius:10px;
+}
+
+.chat-box{
+display:none;
+background:white;
+color:black;
+padding:12px;
+border-radius:10px;
+margin-top:15px;
+font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HOME -->
+<div class="page active" id="home">
+<div class="card">
+
+<img src="https://cdn-icons-png.flaticon.com/512/6997/6997662.png" class="avatar">
+
+<h1>NASHLING FATHIMA T</h1>
+
+<p>B.E Computer Science and Engineering (2nd Year)</p>
+
+<p>Aspiring Software Developer</p>
+
+<p>Web Developer • App Developer • UI/UX Designer</p>
+
+<button class="btn" onclick="showPage('about')">
+Next ➜
+</button>
+
+</div>
+</div>
+
+<!-- ABOUT -->
+<div class="page" id="about">
+<div class="card">
+
+<h2>About Me</h2>
+
+<p>
+I am a passionate Computer Science and Engineering student with a strong interest in Web Development, App Development, UI/UX Design and Game Development.
+</p>
+
+<p>
+I enjoy building innovative digital solutions and continuously learning new technologies to enhance my technical and problem-solving skills.
+</p>
+
+<button class="btn" onclick="showPage('home')">⬅ Back</button>
+
+<button class="btn" onclick="showPage('skills')">Next ➜</button>
+
+</div>
+</div>
+
+<!-- SKILLS -->
+<div class="page" id="skills">
+<div class="card">
+
+<h2>Skills</h2>
+
+<ul>
+<li>HTML</li>
+<li>Python</li>
+<li>Java</li>
+<li>C++</li>
+<li>Communication Skills</li>
+<li>Teamwork</li>
+<li>Problem Solving</li>
+</ul>
+
+<br>
+
+<h2>Languages</h2>
+
+<ul>
+<li>Tamil</li>
+<li>English</li>
+<li>German</li>
+<li>French</li>
+</ul>
+
+<button class="btn" onclick="showPage('about')">⬅ Back</button>
+
+<button class="btn" onclick="showPage('education')">Next ➜</button>
+
+</div>
+</div>
+
+<!-- EDUCATION -->
+<div class="page" id="education">
+<div class="card">
+
+<h2>Education</h2>
+
+<p><b>B.E Computer Science and Engineering</b></p>
+
+<p>Kumaraguru College of Technology</p>
+
+<p>Second Year Student</p>
+
+<button class="btn" onclick="showPage('skills')">⬅ Back</button>
+
+<button class="btn" onclick="showPage('projects')">Next ➜</button>
+
+</div>
+</div>
+
+<!-- PROJECTS -->
+<div class="page" id="projects">
+<div class="card">
+
+<h2>Completed Projects</h2>
+
+<ul>
+<li>PSG Hackathon – Fire Alarm System</li>
+<li>Healthcare Domain Blood Donation System</li>
+<li>Smart Hospital Recruitment System</li>
+</ul>
+
+<br>
+
+<h2>Current Projects</h2>
+
+<ul>
+<li>Web Development Based Project</li>
+<li>App Development Based Project</li>
+</ul>
+
+<button class="btn" onclick="showPage('education')">⬅ Back</button>
+
+<button class="btn" onclick="showPage('contact')">Next ➜</button>
+
+</div>
+</div>
+
+<!-- CONTACT -->
+<div class="page" id="contact">
+<div class="card">
+
+<h2>Contact Me</h2>
+
+<input type="text" placeholder="Full Name">
+
+<input type="email" placeholder="Email Address">
+
+<textarea rows="5" id="msg" placeholder="Type Hi"></textarea>
+
+<button class="btn" onclick="sendMessage()">
+Send Message
+</button>
+
+<div class="chat-box" id="reply"></div>
+
+<br>
+
+<button class="btn" onclick="showPage('projects')">⬅ Back</button>
+
+<button class="btn" onclick="showPage('career')">Next ➜</button>
+
+</div>
+</div>
+
+<!-- CAREER -->
+<div class="page" id="career">
+<div class="card">
+
+<h2>Career Objective</h2>
+
+<p>
+Seeking Internship and Job Opportunities in:
+</p>
+
+<ul>
+<li>Software Development</li>
+<li>Web Development</li>
+<li>App Development</li>
+<li>UI/UX Design</li>
+<li>Cyber Security</li>
+</ul>
+
+<br>
+
+<p>
+I am eager to contribute my skills, creativity and technical knowledge while continuously learning and growing.
+</p>
+
+<button class="btn" onclick="showPage('contact')">
+⬅ Back
+</button>
+
+<button class="btn" onclick="showPage('home')">
+🏠 Home
+</button>
+
+</div>
+</div>
+
+<script>
+
+function showPage(pageId){
+
+document.querySelectorAll('.page').forEach(page=>{
+page.classList.remove('active');
+});
+
+document.getElementById(pageId).classList.add('active');
+}
+
+function sendMessage(){
+
+let msg=document.getElementById("msg").value;
+
+let reply=document.getElementById("reply");
+
+reply.style.display="block";
+
+reply.innerHTML="📩 Received: " + msg;
+}
+
+</script>
+
+</body>
+</html>
